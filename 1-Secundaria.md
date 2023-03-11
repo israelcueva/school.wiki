@@ -1,1 +1,1 @@
-Hi
+# 1BS01 - Conozco y aplico las buenas prácticas en la sala de Computo.
