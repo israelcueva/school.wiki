@@ -1,1 +1,7 @@
-# 1BS01 - Conozco y aplico las buenas prácticas en la sala de Computo.
+# 1er Bimestre
+
+***
+
+## 1º Unidad: Introducción
+
+### 1BS01 - Usando el computador adecuadamente
